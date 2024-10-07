@@ -1,1 +1,3 @@
-Welcome to the Backend wiki!
+# DredgeSMP Backend
+
+Welcome to the DredgeSMP Backend wiki!
