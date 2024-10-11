@@ -49,7 +49,7 @@ Now imagine you want to add a custom name, an Unbreakable tag, some custom data,
   },
   {
     "function": "minecraft:set_nbt",
-    "tag": "{Combo_Axe:0b, Combo_Axe_Prototype:1b, Prototype:1b}"
+    "tag": "{ComboAxe:0b, ComboAxePrototype:1b, Prototype:1b}"
   },
   {
     "function": "minecraft:reference",

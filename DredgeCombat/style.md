@@ -1,8 +1,18 @@
 # Style
 
+## Scoreboard Objectives
+
+Scoreboard objectives should be prefixed with the namespace of the datapack they are in to prevent conflicts. The name of the following scoreboard objective should be in `PascalCase`.
+
+✅ `scoreboard objectives add dredgecombat:MoveTime`
+
+❌ `MoveTime`
+
+❌ `dredgecombat:move_time`
+
 ## Constants
 
-Constants are declared under the `scoreboard objectives add` command of their scoreboard, typically in `load.mcfunction`. The names ("players") of all constants on scoreboards should be in `SCREAMING_SNAKE_CASE`, and be prefixed with `#`, which makes them not appear on the scoreboard. Constants may be declared on the `Constants` scoreboard if they aren't specific (`ONE`, `ZERO`, `PI`, `TAU`, etc.), but if they are used for comparison with variable scoreboard values they should be declared on the relevant scoreboard (`RANK_A` would be declared on the `ComboMeter` scoreboard).
+Constants are declared under the `scoreboard objectives add` command of their scoreboard, typically in `load.mcfunction`. The names ("players") of all constants on scoreboards should be in `SCREAMING_SNAKE_CASE`, and be prefixed with `#`, which makes them not appear on the scoreboard. Constants may be declared on the `Constants` scoreboard if they aren't specific (`ONE`, `ZERO`, `PI`, `TAU`, etc.), but if they are used for comparison with variable scoreboard values they should be declared on the relevant scoreboard (`RANK_A` would be declared on the `dredgecombat:ComboMeter` scoreboard).
 
 ## Custom NBT Tags
 
